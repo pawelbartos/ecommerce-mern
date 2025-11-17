@@ -1,0 +1,270 @@
+.product-detail {
+  padding-bottom: 120px;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+.product-detail-content {
+  padding: 16px;
+}
+
+.product-image-section {
+  margin-bottom: 20px;
+}
+
+.main-product-image {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.image-dots {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #cccccc;
+}
+
+.dot.active {
+  background-color: #0f7b0f;
+}
+
+.product-info-section {
+  padding: 0 4px;
+}
+
+.delivery-rating {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.delivery-info,
+.rating-info {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  color: #666666;
+}
+
+.clock-icon,
+.star-icon {
+  font-size: 14px;
+  color: #0f7b0f;
+}
+
+.review-count {
+  color: #999999;
+}
+
+.product-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.product-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000000;
+  flex: 1;
+}
+
+.veg-indicator {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #0f7b0f;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.veg-dot {
+  width: 10px;
+  height: 10px;
+  background-color: #0f7b0f;
+  border-radius: 50%;
+}
+
+.unit-selection {
+  margin-bottom: 20px;
+}
+
+.unit-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #000000;
+}
+
+.unit-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.unit-btn {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.unit-btn.selected {
+  border-color: #0f7b0f;
+  background-color: #e8f5e9;
+}
+
+.unit-text {
+  font-size: 14px;
+  color: #000000;
+  font-weight: 500;
+}
+
+.unit-price {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;
+}
+
+.view-details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #0f7b0f;
+  font-size: 14px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.chevron {
+  font-size: 12px;
+  transition: transform 0.3s;
+}
+
+.chevron.up {
+  transform: rotate(180deg);
+}
+
+.product-details {
+  padding: 12px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #666666;
+  line-height: 1.6;
+}
+
+.brand-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+}
+
+.brand-logo {
+  width: 50px;
+  height: 50px;
+  background-color: #ffffff;
+  border: 2px solid #0f7b0f;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: #0f7b0f;
+}
+
+.brand-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.brand-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;
+}
+
+.explore-link {
+  font-size: 14px;
+  color: #0f7b0f;
+}
+
+.add-to-cart-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #ffffff;
+  padding: 16px;
+  border-top: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 999;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cart-bar-left {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.selected-unit {
+  font-size: 14px;
+  color: #000000;
+  font-weight: 500;
+}
+
+.selected-price {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000000;
+}
+
+.tax-info {
+  font-size: 11px;
+  color: #666666;
+}
+
+.add-to-cart-button {
+  background-color: #0f7b0f;
+  color: #ffffff;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-to-cart-button:hover {
+  background-color: #0a5f0a;
+}
+
